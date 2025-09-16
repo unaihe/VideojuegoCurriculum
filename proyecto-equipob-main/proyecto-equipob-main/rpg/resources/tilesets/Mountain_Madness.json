@@ -1,0 +1,14 @@
+{ "columns":36,
+ "image":"Mountain_Madness.png",
+ "imageheight":896,
+ "imagewidth":1152,
+ "margin":0,
+ "name":"Mountain_Madness",
+ "spacing":0,
+ "tilecount":1008,
+ "tiledversion":"1.10.2",
+ "tileheight":32,
+ "tilewidth":32,
+ "type":"tileset",
+ "version":"1.10"
+}

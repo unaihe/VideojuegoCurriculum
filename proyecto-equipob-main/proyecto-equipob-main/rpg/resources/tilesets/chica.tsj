@@ -1,0 +1,14 @@
+{ "columns":2,
+ "image":"..\/characters\/Pelirroja\/chica.png",
+ "imageheight":230,
+ "imagewidth":130,
+ "margin":0,
+ "name":"chica",
+ "spacing":0,
+ "tilecount":6,
+ "tiledversion":"1.10.2",
+ "tileheight":60,
+ "tilewidth":60,
+ "type":"tileset",
+ "version":"1.10"
+}
